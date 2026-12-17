@@ -16,6 +16,8 @@ npm run dev
 - `src/lib/supabase/server.ts` – cliente para Server Components / Actions / Route Handlers
 - `src/lib/supabase/proxy.ts` + `src/proxy.ts` – refresca la sesión de auth en cada petición
 - `supabase/migrations/` – migraciones SQL de la base de datos
+- `src/lib/supabase/database.types.ts` – tipos generados del esquema (regenerar tras cada migración)
+- `docs/spec.md` – especificación de la fase 1
 
 ## Variables de entorno
 
