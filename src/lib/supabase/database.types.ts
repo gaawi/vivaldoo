@@ -106,6 +106,7 @@ export type Database = {
           catalog: string | null
           composer_id: number | null
           composer_name: string | null
+          detail: string | null
           event_id: number
           id: number
           position: number
@@ -117,6 +118,7 @@ export type Database = {
           catalog?: string | null
           composer_id?: number | null
           composer_name?: string | null
+          detail?: string | null
           event_id: number
           id?: never
           position: number
@@ -127,6 +129,7 @@ export type Database = {
           catalog?: string | null
           composer_id?: number | null
           composer_name?: string | null
+          detail?: string | null
           event_id?: number
           id?: never
           position?: number
@@ -165,6 +168,7 @@ export type Database = {
           price_max: number | null
           price_min: number | null
           slug: string
+          source_url: string | null
           starts_at: string
           status: string
           tags: string[]
@@ -188,6 +192,7 @@ export type Database = {
           price_max?: number | null
           price_min?: number | null
           slug: string
+          source_url?: string | null
           starts_at: string
           status?: string
           tags?: string[]
@@ -210,6 +215,7 @@ export type Database = {
           price_max?: number | null
           price_min?: number | null
           slug?: string
+          source_url?: string | null
           starts_at?: string
           status?: string
           tags?: string[]
